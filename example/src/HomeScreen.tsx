@@ -14,11 +14,11 @@ const HomeScreen: React.FC<Props> = ({ navigation }) => {
     <View style={styles.container}>
       <Text style={styles.title}>Home Screen</Text>
       <View>
-      <TouchableOpacity onPress={() => navigation.navigate('Profile')}>
+      <TouchableOpacity accessibilityRole="button" onPress={() => navigation.navigate('Profile')}>
         <Text style={styles.buttonText}>Profile Screen</Text>
       </TouchableOpacity>
 
-      <TouchableOpacity onPress={() => navigation.navigate('Settings')}>
+      <TouchableOpacity accessibilityRole="button" onPress={() => navigation.navigate('Settings')}>
         <Text style={styles.buttonText}>Settings Screen</Text>
       </TouchableOpacity>
       </View>

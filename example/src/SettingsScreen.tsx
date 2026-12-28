@@ -20,7 +20,7 @@ const SettingsScreen: React.FC<Props> = ({navigation}) => {
   return (
     <View style={styles.container}>
       <View style={styles.header}>
-        <TouchableOpacity
+        <TouchableOpacity accessibilityRole="button"
           onPress={() => navigation.goBack()}
           style={styles.backIcon}>
           <Text>Back</Text>
@@ -28,7 +28,7 @@ const SettingsScreen: React.FC<Props> = ({navigation}) => {
         <Text style={styles.screenTitle}>Profile Screen</Text>
       </View>
       <View style={styles.content}>
-        <TouchableOpacity
+        <TouchableOpacity accessibilityRole="button"
           onPress={async () => {
             await trackEvent('SettingsScreen', {
               MobileClick: {},
